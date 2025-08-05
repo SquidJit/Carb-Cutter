@@ -54,6 +54,9 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
+*.ress
+*.dylib
+*.unity3d
 
 # Unity3D generated meta files
 *.pidb.meta
